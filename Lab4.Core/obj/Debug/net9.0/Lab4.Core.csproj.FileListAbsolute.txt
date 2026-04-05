@@ -1,0 +1,15 @@
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/bin/Debug/net9.0/Lab4.Core.deps.json
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/bin/Debug/net9.0/Lab4.Core.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/bin/Debug/net9.0/Lab4.Core.pdb
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/bin/Debug/net9.0/Lab4.Core.xml
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.csproj.AssemblyReference.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.AssemblyInfoInputs.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.AssemblyInfo.cs
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.csproj.CoreCompileInputs.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.sourcelink.json
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/refint/Lab4.Core.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.xml
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/Lab4.Core.pdb
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Core/obj/Debug/net9.0/ref/Lab4.Core.dll

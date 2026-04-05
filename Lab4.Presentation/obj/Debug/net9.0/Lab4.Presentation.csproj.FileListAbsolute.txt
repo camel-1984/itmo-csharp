@@ -1,0 +1,15 @@
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/bin/Debug/net9.0/Lab4.Presentation.deps.json
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/bin/Debug/net9.0/Lab4.Presentation.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/bin/Debug/net9.0/Lab4.Presentation.pdb
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/bin/Debug/net9.0/Lab4.Presentation.xml
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.csproj.AssemblyReference.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.AssemblyInfoInputs.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.AssemblyInfo.cs
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.csproj.CoreCompileInputs.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.sourcelink.json
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/refint/Lab4.Presentation.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.xml
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/Lab4.Presentation.pdb
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab4.Presentation/obj/Debug/net9.0/ref/Lab4.Presentation.dll

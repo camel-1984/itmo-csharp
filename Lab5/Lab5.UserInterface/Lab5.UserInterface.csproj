@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <RootNamespace>Itmo.ObjectOrientedProgramming.Lab5.UserInterface</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="../Lab5.Core/Lab5.Core.csproj" />
+        <ProjectReference Include="../Lab5.Infrastructure/Lab5.Infrastructure.csproj" />
+    </ItemGroup>
+</Project>
+

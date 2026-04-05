@@ -1,0 +1,15 @@
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/bin/Debug/net9.0/Lab3.deps.json
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/bin/Debug/net9.0/Lab3.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/bin/Debug/net9.0/Lab3.pdb
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/bin/Debug/net9.0/Lab3.xml
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.csproj.AssemblyReference.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.AssemblyInfoInputs.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.AssemblyInfo.cs
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.csproj.CoreCompileInputs.cache
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.sourcelink.json
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/refint/Lab3.dll
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.xml
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/Lab3.pdb
+/Users/rostislavmolcanov/Documents/itmo/curse2/c#/lab/camel-1984/src/Lab3/obj/Debug/net9.0/ref/Lab3.dll
